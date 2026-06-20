@@ -25,9 +25,7 @@ void main(){
   }
 
 
-// svgsdnsfnfrsm
-
-  // switch case statement
+// switch case statement
 switch (grade) {
   case 'A':
     message = "Excellent";
@@ -39,9 +37,9 @@ switch (grade) {
     message = "Fail";
 
 }
-  print("Student Report:");
+  print("Student Report:\n");
   print("Student Name: $studentName");
   print("Marks: $marks");
-  print("Grade: $grade");
+  print("Grade: $grade\n");
   print("Message: $message");
 }
